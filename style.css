@@ -1,0 +1,630 @@
+/* SCROLL HALUS */
+html{
+    scroll-behavior: smooth;
+}
+nav a:focus-visible,
+a:focus-visible,
+button:focus-visible{
+    outline: 3px solid #d8a45b;
+    outline-offset: 4px;
+}
+
+/*PENGATURAN DASAR WEBSITE*/
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8ec;
+    color: #26352b;
+    font-family: 'poppins', sans-serif;
+    line-height: 1.7;
+}
+
+/*HEADER WEBSITE*/
+header{
+    background-color: #173d2b;
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+header h1{
+    font-size: 32px;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+header img{
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/*MENU NAVIGASI*/
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #d8a45b;
+    color: #173d2b;
+    transform: translateY(-3px);
+}
+
+/*BAGIAN BERANDA*/
+#beranda{
+    background-color: #e9eddf;
+    padding: 80px 30px;
+    text-align: center;
+}
+
+#beranda h2{
+    color: #173d2b;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#beranda p{
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #46564a;
+}
+
+/* TOMBOL PEMESANAN */
+#beranda a,
+article a{
+    display: inline-block;
+    background-color: #173d2b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+#beranda a:hover,
+article a:hover{
+    background-color: #d8a45b;
+    color: #173d2b;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.18);
+}
+
+/* BAGIAN SECTION */
+section {
+    padding: 50px 40px;
+}
+
+section h2 {
+    color: #173d2b;
+    font-size: 28px;
+}
+
+/* KARTU PRODUK MENGGUNAKAM GRID */
+.produk-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.produk-container article{
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    margin: 0;
+    border: 1px solid #e5e5e5;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.produk-container article img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.produk-container article figure {
+    margin: 0;
+}
+
+.produk-container article figcaption {
+    font-size: 13px;
+    color: #777;
+}
+
+.produk-container article h3 {
+    color: #173d2b;
+    font-size: 19px;
+}
+
+.produk-container article:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* BAGIAN KONTAK */
+#kontak {
+    background-color: #e9eddf;
+}
+
+#kontak a {
+    color: #173d2b;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: #173d2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* TAMPILAN MOBILE/HP */
+@media (max-width: 600px){
+    .produk-container{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .produk-container article {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    header {
+        padding: 20px 15px;
+    }
+    
+    header h1 {
+        font-size: 25px;
+    }
+    
+    nav a {
+        font-size: 14px;
+    }
+
+    #beranda {
+        padding: 50px 20px;
+    }
+
+    #beranda h2 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 35px 20px;
+    }
+}
+
+/*EFEK HOVER KARTU PRODUK*/
+.produk-container article:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/*JUDUL WEBSITE*/
+header h1{
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/*JUDUL SECTION*/
+section h2{
+    color: #173d2b;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/*JUDUL KARTU PRODUK*/
+.produk-container article h3{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/*RESPONSITIVE WEBSITE*/
+@media (max-width: 600px) {
+    header{
+        padding: 20px 15px;
+    }
+
+    header h1{
+        font-size: 25px;
+    }
+
+    header img{
+        width: 120px;
+        height: 120px;
+    }
+
+    nav{
+        gap: 5px;
+    }
+
+    nav a{
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    #beranda{
+        padding: 60px 20px;
+    }
+
+    #beranda h2{
+        font-size: 28px;
+    }
+
+    #beranda p{
+        font-size: 16px;
+    }
+
+    section{
+        padding: 35px 20px;
+    }
+
+    .produk-container{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .produk-container article{
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    #form-pemesanan{
+        padding: 20px;
+    }
+    
+}
+
+/* FORMULIR PESANANAN */
+#pemesanan{
+    background-color: #f8f5ec;
+}
+
+#pemesanan h2{
+    text-align: center;
+}
+
+#pemesanan > p{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* KOTAK FORM */
+#form-pemesanan{
+    background-color: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* SETIAP INPUT */
+.form-group{
+    margin-bottom: 20px;
+}
+
+/* LABEL */
+.form-group label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #173d2b;
+}
+
+/* INPUT, SELECT, TEXTAREA */
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-family: 'poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* EFEK KETIKA INPUT DIKLIK */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color: #173d2b;
+    box-shadow: 0 0 3px rgba(23, 61, 43, 0.12);
+    outline: none;
+}
+
+/* TOMBOL FORM */
+#form-pemesanan button{
+    width: 100%;
+    padding: 14px;
+    background-color: #173d2b;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#form-pemesanan button:hover{
+    background-color: #d8a45b;
+    color: #173d2b;
+}
+
+/* TOMBOL PEMESANAN */
+#btn-pesan{
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #173d2b;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-family: 'poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#btn-pesan:hover{
+    background-color: #24583c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(23, 61, 43, 0.2);
+}
+
+#btn-pesan:active{
+    transform: scale(0.98);
+}
+
+#btn-pesan:disabled{
+    background-color: #8a9b8f;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* RESPONSIVE FORM */
+@media (max-width:600px) {
+    #form-pemesanan{
+        padding: 20px;
+    }
+}
+
+/* TOMBOL BACK TO TOP */
+#btnTop{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background-color: #173d2b;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#btnTop:hover {
+    background-color: #d8a45b;
+    color: #173d2b;
+}
+
+/* DAFTAR PRODUK PEMESANAN */
+.produk-pesanan{
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #f8f8f8ec;
+    border: 1px solid #e0e5df;
+    border-radius: 10px;
+}
+
+.produk-pesanan label{
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #173d2b;
+    flex: 1;
+}
+
+.produk-pesanan input{
+    width: 85px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'poppins', sans-serif;
+    font-size: 14px;
+    transition: 0.3s ease;
+    flex: 0 0 85px;
+    text-align: center;
+}
+
+.produk-pesanan input:focus{
+    border-color: #173d2b;
+    box-shadow: 0 0 5px rgba(23, 61, 43, 0.2);
+    outline: none;
+}
+
+/* TAMPILAN TOTAL HARGA */
+#total-harga{
+    font-size: 24px;
+    font-weight: 700;
+    color: #173d2b;
+    background-color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #173d2b;
+}
+
+/* PESAN KESALAHAN FORMULIR */
+.pesan-error{
+    color: #dc2626;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* GALERI PRODUK */
+#galeri{
+    background-color: #e9eddf;
+    text-align: center;
+}
+
+#galeri h2 {
+    color: #173d2b;
+}
+
+.galeri-container{
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(240px, 1fr)
+    );
+    gap: 25px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.galeri-item{
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.galeri-item img{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.galeri-item h3{
+    color: #173d2b;
+}
+
+.galeri-item:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+}
+
+/* RESPONSITIVE GALERI */
+@media (max-width: 600px) {
+    .galeri-container{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* RESPONSITIVE TABLET DAN HP */
+@media screen and (max-width: 768px){
+    
+    #pemesanan {
+        padding: 25px 15px;
+    }
+
+    #form-pemesanan {
+        padding: 20px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 16px;
+    }
+
+    .produk-pesanan {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .produk-pesanan label {
+        font-size: 13px;
+    }
+
+    #btn-pesan {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+/* RESPONSIVE HP KECIL */
+@media screen and (max-width: 480px) {
+
+    #pemesanan {
+        padding: 20px 12px;
+    }
+
+    #form-pemesanan {
+        padding: 15px;
+    }
+
+    .produk-pesanan {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .produk-pesanan label {
+        font-size: 12px;
+        margin-bottom: 0;
+        font-size: 14px;
+    }
+
+    .produk-pesanan input {
+        flex-basis: 65px;
+        width: 65px;
+        font-size: 14px;
+    }
+
+}
